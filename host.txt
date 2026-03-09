@@ -1,7 +1,7 @@
-0.0.0.0 ff.dr.grtc.garenanow.com
-0.0.0.0 privacy-sandbox.appsflyersdk.com
-0.0.0.0 dl.dir.freefiremobile.com
-0.0.0.0 dl.ak.freefiremobile.com
-0.0.0.0 dl.castle.freefiremobile.com
-0.0.0.0 rslw0r.inapps.appsflyersdk.com
-0.0.0.0 version.ggwhitehawk.com
+ff.dr.grtc.garenanow.com
+privacy-sandbox.appsflyersdk.com
+dl.dir.freefiremobile.com
+dl.ak.freefiremobile.com
+dl.castle.freefiremobile.com
+rslw0r.inapps.appsflyersdk.com
+version.ggwhitehawk.com
